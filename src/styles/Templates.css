@@ -1,0 +1,372 @@
+/* Global Template Styles ensuring A4 fit */
+/* 210mm x 297mm */
+
+.resume-page {
+    width: 100%;
+    min-height: 100%;
+    box-sizing: border-box;
+    font-family: inherit;
+    color: #1e293b;
+    line-height: 1.5;
+    background-color: white;
+}
+
+/* =========================================
+   Modern Template (Sidebar Layout)
+   ========================================= */
+.t-modern {
+    display: flex;
+    min-height: 100%;
+    font-family: 'Inter', sans-serif;
+}
+
+.t-modern-sidebar {
+    width: 32%;
+    background-color: #1e293b;
+    color: white;
+    padding: 2rem;
+    flex-shrink: 0;
+}
+
+.t-modern-main {
+    flex: 1;
+    padding: 2rem 2.5rem;
+    background-color: white;
+}
+
+.t-modern .name {
+    font-size: 2rem;
+    font-weight: 700;
+    line-height: 1.2;
+    margin-bottom: 0.5rem;
+    color: #0f172a;
+}
+
+.t-modern-sidebar .name {
+    color: white;
+}
+
+.t-modern .job-title {
+    font-size: 1rem;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    color: #64748b;
+    margin-bottom: 2rem;
+}
+
+.t-modern-sidebar .job-title {
+    color: #94a3b8;
+}
+
+.t-modern-section {
+    margin-bottom: 2rem;
+}
+
+.t-modern-sidebar .section-title {
+    font-size: 1rem;
+    text-transform: uppercase;
+    font-weight: 700;
+    border-bottom: 1px solid #334155;
+    padding-bottom: 0.5rem;
+    margin-bottom: 1rem;
+    color: white;
+}
+
+.t-modern-main .section-title {
+    font-size: 1.25rem;
+    font-weight: 700;
+    color: #1e293b;
+    border-bottom: 2px solid #e2e8f0;
+    padding-bottom: 0.5rem;
+    margin-bottom: 1.5rem;
+}
+
+.t-modern-item {
+    margin-bottom: 1.5rem;
+}
+
+/* =========================================
+   Professional Template (Classic Top Header)
+   ========================================= */
+.t-professional {
+    padding: 3rem;
+    font-family: 'Merriweather', serif;
+}
+
+.t-professional-header {
+    border-bottom: 2px solid #0f172a;
+    padding-bottom: 2rem;
+    margin-bottom: 2rem;
+    text-align: center;
+}
+
+.t-professional .name {
+    font-size: 2.5rem;
+    font-weight: 700;
+    margin-bottom: 0.5rem;
+}
+
+.t-professional .contact-info {
+    font-family: 'Open Sans', sans-serif;
+    font-size: 0.9rem;
+    color: #475569;
+    display: flex;
+    justify-content: center;
+    gap: 1.5rem;
+    flex-wrap: wrap;
+}
+
+.t-professional .section-title {
+    font-family: 'Open Sans', sans-serif;
+    font-size: 1rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    color: #475569;
+    margin-top: 2rem;
+    margin-bottom: 1rem;
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+
+.t-professional .section-title::after {
+    content: "";
+    flex: 1;
+    height: 1px;
+    background-color: #e2e8f0;
+}
+
+.t-professional-grid {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 3rem;
+}
+
+/* =========================================
+   Creative Template (Bold Header)
+   ========================================= */
+.t-creative {
+    font-family: 'Lato', sans-serif;
+}
+
+.t-creative-header {
+    background-color: #ec4899;
+    padding: 3rem;
+    color: white;
+}
+
+.t-creative .name {
+    font-size: 3rem;
+    font-weight: 300;
+    letter-spacing: -1px;
+}
+
+.t-creative .job-title {
+    font-weight: 700;
+    text-transform: uppercase;
+    opacity: 0.9;
+}
+
+.t-creative-body {
+    padding: 3rem;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 3rem;
+}
+
+.t-creative .section-title {
+    font-weight: 700;
+    color: #ec4899;
+    font-size: 1.25rem;
+    margin-bottom: 1rem;
+}
+
+/* =========================================
+   Academic Template (Dense)
+   ========================================= */
+.t-academic {
+    padding: 2.5rem;
+    font-family: 'Times New Roman', Times, serif;
+    line-height: 1.4;
+}
+
+.t-academic-header {
+    text-align: left;
+    border-bottom: 1px solid #000;
+    padding-bottom: 1rem;
+    margin-bottom: 1rem;
+}
+
+.t-academic .name {
+    font-size: 24pt;
+    font-weight: bold;
+}
+
+.t-academic .section-title {
+    font-size: 12pt;
+    font-weight: bold;
+    text-transform: uppercase;
+    margin-top: 1.5rem;
+    margin-bottom: 0.5rem;
+}
+
+/* Utilities within templates */
+.t-item-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    margin-bottom: 0.25rem;
+}
+
+.t-bold {
+    font-weight: 700;
+}
+
+.t-italic {
+    font-style: italic;
+}
+
+.t-muted {
+    color: #64748b;
+    font-size: 0.9em;
+}
+
+.t-list {
+    list-style: disc;
+    padding-left: 1.2rem;
+    margin-top: 0.5rem;
+}
+
+.t-contact-item {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    margin-bottom: 0.5rem;
+}
+
+.t-tag {
+    display: inline-block;
+    background: #f1f5f9;
+    padding: 0.2rem 0.6rem;
+    border-radius: 4px;
+    font-size: 0.85em;
+    margin-right: 0.5rem;
+    margin-bottom: 0.5rem;
+}
+
+.t-modern-sidebar .t-tag {
+    background: rgba(255, 255, 255, 0.1);
+    color: white;
+}
+/* =========================================
+   Minimalist Template
+   ========================================= */
+.t-minimal {
+  padding: 3rem;
+  font-family: 'Open Sans', sans-serif;
+  color: #333;
+}
+
+.t-minimal-header {
+  margin-bottom: 3rem;
+}
+
+.t-minimal .name {
+  font-size: 2.25rem;
+  font-weight: 300;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  margin-bottom: 0.5rem;
+}
+
+.t-minimal .job-title {
+  font-size: 0.9rem;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  color: #888;
+  margin-bottom: 1rem;
+}
+
+.t-minimal .contact-info {
+  font-size: 0.85rem;
+  color: #666;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.5rem;
+  margin-top: 1rem;
+}
+
+.t-minimal .section-title {
+  font-size: 0.85rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  border-bottom: 1px solid #eee;
+  padding-bottom: 0.5rem;
+  margin-bottom: 1.5rem;
+  color: #000;
+}
+
+.t-minimal-item {
+  margin-bottom: 2rem;
+}
+
+/* =========================================
+   Executive Template
+   ========================================= */
+.t-executive {
+  padding: 0;
+  font-family: 'Merriweather', serif;
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+}
+
+.t-executive-header {
+  background-color: #1e3a8a; /* Dark Blue */
+  color: white;
+  padding: 3rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.t-executive .name {
+  font-size: 2.5rem;
+  font-weight: 700;
+  margin-bottom: 0.25rem;
+}
+
+.t-executive .job-title {
+  font-family: 'Inter', sans-serif;
+  font-size: 1rem;
+  opacity: 0.8;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.t-executive-body {
+  padding: 3rem;
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 3rem;
+  flex: 1;
+}
+
+.t-executive .section-title {
+  font-family: 'Inter', sans-serif;
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: #1e3a8a;
+  text-transform: uppercase;
+  border-bottom: 2px solid #1e3a8a;
+  padding-bottom: 0.25rem;
+  margin-bottom: 1.25rem;
+}
+
+.t-executive-sidebar {
+  background-color: #f8fafc;
+  padding: 1.5rem;
+  border-radius: 8px;
+}
